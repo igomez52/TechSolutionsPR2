@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - TechSolutions PR</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>TechSolutions PR</h1>
+        <p>Impulsando la transformación digital de Puerto Rico</p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="portafolio.html">Portafolio</a>
+        <a href="contacto.html" class="activo">Contacto</a>
+    </nav>
+
+    <div class="contenedor">
+        <section id="destacada" class="destacada-interna">
+            <div class="columna izquierda">
+                <p class="frase">CONTACTO</p>
+                <h2>Estamos listos para trabajar contigo</h2>
+                <p>Envía tu solicitud y conversemos sobre cómo nuestras soluciones pueden impulsar tu proyecto.</p>
+            </div>
+        </section>
+
+        <section class="contacto-seccion">
+            <h2>Contáctanos</h2>
+            <p>Complete el siguiente formulario para comunicarse con nuestro equipo.</p>
+            <p class="nota-obligatoria">Los campos marcados con * son obligatorios.</p>
+
+            <form id="formulario-contacto">
+                <label for="nombre">Nombre: *</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo electrónico: *</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="telefono">Teléfono: *</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="(787)5551234" pattern="\([0-9]{3}\)[0-9]{7}" maxlength="12" title="Escribe 10 dígitos. Ejemplo: (787)5551234" required>
+
+                <label for="mensaje">Mensaje: *</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 TechSolutions PR - Todos los derechos reservados</p>
+        <p>Desarrollado por Ian Gomez</p>
+        <div class="redes-sociales">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="icono-red"><img src="../images/facebook-icon.svg" alt="Facebook"></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="icono-red"><img src="../images/linkedin-icon.svg" alt="LinkedIn"></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="icono-red"><img src="../images/instagram-icon.svg" alt="Instagram"></a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="icono-red"><img src="../images/whatsapp-icon.svg" alt="WhatsApp"></a>
+        </div>
+    </footer>
+    <script src="../js/contacto.js"></script>
+</body>
+</html>
